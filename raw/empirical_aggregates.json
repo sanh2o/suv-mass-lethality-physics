@@ -1,0 +1,122 @@
+{
+  "us_fars_2019_2024": [
+    {
+      "cls": "car",
+      "veh_in_fatal": 126328,
+      "occupant_deaths": 78915
+    },
+    {
+      "cls": "suv",
+      "veh_in_fatal": 67505,
+      "occupant_deaths": 33737
+    },
+    {
+      "cls": "pickup",
+      "veh_in_fatal": 55400,
+      "occupant_deaths": 26385
+    },
+    {
+      "cls": "motorcycle",
+      "veh_in_fatal": 36425,
+      "occupant_deaths": 35649
+    },
+    {
+      "cls": "heavy_truck",
+      "veh_in_fatal": 32592,
+      "occupant_deaths": 5893
+    },
+    {
+      "cls": "bus",
+      "veh_in_fatal": 1195,
+      "occupant_deaths": 131
+    }
+  ],
+  "us_crss_2021_2024": [
+    {
+      "cls": "pickup",
+      "raw_veh": 44093,
+      "weighted_veh": 5400322.3,
+      "weighted_fatal_veh": 16027.7
+    },
+    {
+      "cls": "motorcycle",
+      "raw_veh": 12537,
+      "weighted_veh": 413937.7,
+      "weighted_fatal_veh": 22322.1
+    },
+    {
+      "cls": "suv",
+      "raw_veh": 91579,
+      "weighted_veh": 10564165.6,
+      "weighted_fatal_veh": 20592.4
+    },
+    {
+      "cls": "car",
+      "raw_veh": 163581,
+      "weighted_veh": 19920816.6,
+      "weighted_fatal_veh": 49017.8
+    },
+    {
+      "cls": "bus",
+      "raw_veh": 1695,
+      "weighted_veh": 214461.0,
+      "weighted_fatal_veh": 61.7
+    },
+    {
+      "cls": "heavy_truck",
+      "raw_veh": 20837,
+      "weighted_veh": 2630450.8,
+      "weighted_fatal_veh": 3586.3
+    }
+  ],
+  "uk_stats19_ped_by_striker_2021_2024": [
+    {
+      "cls": "car_taxi",
+      "ped_casualties": 57399,
+      "ped_fatal": 1042,
+      "ped_ksi": 17211,
+      "fatal_pct": 1.82,
+      "ksi_pct": 29.98
+    },
+    {
+      "cls": "van_light",
+      "ped_casualties": 5595,
+      "ped_fatal": 157,
+      "ped_ksi": 1786,
+      "fatal_pct": 2.81,
+      "ksi_pct": 31.92
+    },
+    {
+      "cls": "motorcycle",
+      "ped_casualties": 3566,
+      "ped_fatal": 56,
+      "ped_ksi": 1175,
+      "fatal_pct": 1.57,
+      "ksi_pct": 32.95
+    },
+    {
+      "cls": "bus",
+      "ped_casualties": 2662,
+      "ped_fatal": 95,
+      "ped_ksi": 946,
+      "fatal_pct": 3.57,
+      "ksi_pct": 35.54
+    },
+    {
+      "cls": "bicycle",
+      "ped_casualties": 2009,
+      "ped_fatal": 6,
+      "ped_ksi": 652,
+      "fatal_pct": 0.3,
+      "ksi_pct": 32.45
+    },
+    {
+      "cls": "hgv",
+      "ped_casualties": 964,
+      "ped_fatal": 163,
+      "ped_ksi": 497,
+      "fatal_pct": 16.91,
+      "ksi_pct": 51.56
+    }
+  ]
+}

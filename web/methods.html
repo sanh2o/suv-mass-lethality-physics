@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Methods &amp; Sources · SUV Mass &amp; Lethality Physics</title>
+<meta name="description" content="FARS/CRSS/STATS19 aggregation, pedestrian fatality logit, momentum conservation, and AASHO w^4 equations.">
+<link rel="canonical" href="https://sanh2o.github.io/suv-mass-lethality-physics/methods.html">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap doc">
+  <section class="hero">
+    <div class="kicker">Methods &amp; sources</div>
+    <h1>Equations &amp; crash-data provenance</h1>
+    <p class="thesis">All physics calculations run in the browser from <code>web/js/model.js</code> and anonymized aggregate tables in <code>web/data/fleet_stats.json</code>.</p>
+  </section>
+  <h2>Core equations</h2>
+  <div class="eq">P_ped(v, H)  = sigmoid(−6.12 + 0.098·v_kmh) × [1 + max(−0.25, (H_cm − 72)·0.0145)]
+Δv_partner   = [m_subject / (m_subject + m_partner)] · v_rel
+Wear_w4      = (m_subject / 1380)⁴
+D_stop       = v·t_react + v² / (2·μ·g)</div>
+  <h2>Model parameters</h2>
+  <div class="tbl"><table><thead><tr><th>Key</th><th>Parameter</th><th class="n">Default</th><th class="n">Range</th><th>Kind</th><th>Basis</th></tr></thead><tbody id="param-rows"></tbody></table></div>
+  <h2>Primary sources</h2>
+  <div class="tbl"><table><thead><tr><th>Source</th><th>Coverage</th></tr></thead><tbody id="source-rows"></tbody></table></div>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/methods.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SUV Mass, Road Wear &amp; Lethality Physics</title>
+<meta name="description" content="When passenger vehicles grow 400 kg heavier and 20 cm taller at the hood, what happens to pedestrian fatality risk, collision momentum transfer, pothole road wear (w^4), and EV energy?">
+<link rel="canonical" href="https://sanh2o.github.io/suv-mass-lethality-physics/">
+<meta property="og:title" content="SUV Mass, Road Wear & Lethality Physics">
+<meta property="og:description" content="US FARS/CRSS and UK STATS19 empirical crash ratios paired with collision momentum, pedestrian impact physics, and AASHO fourth-power road wear.">
+<meta property="og:image" content="https://sanh2o.github.io/suv-mass-lethality-physics/og-card.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<header class="mast"><div class="in"></div></header>
+<main class="wrap">
+  <section class="hero">
+    <div class="kicker">Open audit · road safety &amp; physics · US FARS / UK STATS19</div>
+    <h1>+400 kg and +20 cm hood: what vehicle bloat costs a city</h1>
+    <p class="thesis">When an urban fleet shifts from compact sedans to heavy SUVs and pickups, three physical equations scale against everyone outside the cabin: <b>higher blunt front-end impact height</b>, <b>asymmetric collision momentum transfer</b>, and the <b>AASHO fourth-power law</b> of road damage. We pair multi-year US and UK crash records with exact mechanics.</p>
+    <div class="callout">Adjust curb mass, hood height, urban impact speed, and fleet SUV share in the <a href="calculator.html">calculator</a>.</div>
+  </section>
+
+  <section>
+    <div class="grid g2">
+      <div class="card">
+        <h3>US fatal crash involvement per 1,000 crashes</h3>
+        <p class="small">NHTSA FARS (2019–2024) normalized by survey-weighted CRSS involvements (2021–2024), relative to cars.</p>
+        <div id="us-chart"></div>
+      </div>
+      <div class="card">
+        <h3>UK pedestrian fatality % by striking vehicle</h3>
+        <p class="small">UK DfT STATS19 (2021–2024, 72,195 struck pedestrians): share killed by striker body class.</p>
+        <div id="uk-chart"></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Six vehicle archetypes at 48 km/h</h2>
+    <div id="cards" class="grid g3"></div>
+  </section>
+
+  <section>
+    <h2>What the physics &amp; crash data show</h2>
+    <div id="findings" class="grid g3"></div>
+  </section>
+</main>
+<footer><div class="in"></div></footer>
+<script type="module" src="js/index.js"></script>
+</body>
+</html>

@@ -1,0 +1,205 @@
+{
+  "title": "SUV Mass, Road Wear & Lethality Physics",
+  "us_rates": [
+    {
+      "cls": "car",
+      "fars_vehicles_2019_2024": 126328,
+      "fars_occupant_deaths": 78915,
+      "crss_weighted_vehicles_2021_2024": 19920816.6,
+      "fatal_involvement_per_1k_crss": 6.34,
+      "rel_to_car": 1.0
+    },
+    {
+      "cls": "suv",
+      "fars_vehicles_2019_2024": 67505,
+      "fars_occupant_deaths": 33737,
+      "crss_weighted_vehicles_2021_2024": 10564165.6,
+      "fatal_involvement_per_1k_crss": 6.39,
+      "rel_to_car": 1.01
+    },
+    {
+      "cls": "pickup",
+      "fars_vehicles_2019_2024": 55400,
+      "fars_occupant_deaths": 26385,
+      "crss_weighted_vehicles_2021_2024": 5400322.3,
+      "fatal_involvement_per_1k_crss": 10.26,
+      "rel_to_car": 1.62
+    },
+    {
+      "cls": "motorcycle",
+      "fars_vehicles_2019_2024": 36425,
+      "fars_occupant_deaths": 35649,
+      "crss_weighted_vehicles_2021_2024": 413937.7,
+      "fatal_involvement_per_1k_crss": 88.0,
+      "rel_to_car": 13.88
+    },
+    {
+      "cls": "bus",
+      "fars_vehicles_2019_2024": 1195,
+      "fars_occupant_deaths": 131,
+      "crss_weighted_vehicles_2021_2024": 214461.0,
+      "fatal_involvement_per_1k_crss": 5.57,
+      "rel_to_car": 0.88
+    },
+    {
+      "cls": "heavy_truck",
+      "fars_vehicles_2019_2024": 32592,
+      "fars_occupant_deaths": 5893,
+      "crss_weighted_vehicles_2021_2024": 2630450.8,
+      "fatal_involvement_per_1k_crss": 12.39,
+      "rel_to_car": 1.95
+    }
+  ],
+  "uk_ped_rates": [
+    {
+      "cls": "car_taxi",
+      "ped_casualties": 57399,
+      "ped_fatal": 1042,
+      "ped_ksi": 17211,
+      "fatal_pct": 1.82,
+      "ksi_pct": 29.98
+    },
+    {
+      "cls": "van_light",
+      "ped_casualties": 5595,
+      "ped_fatal": 157,
+      "ped_ksi": 1786,
+      "fatal_pct": 2.81,
+      "ksi_pct": 31.92
+    },
+    {
+      "cls": "motorcycle",
+      "ped_casualties": 3566,
+      "ped_fatal": 56,
+      "ped_ksi": 1175,
+      "fatal_pct": 1.57,
+      "ksi_pct": 32.95
+    },
+    {
+      "cls": "bus",
+      "ped_casualties": 2662,
+      "ped_fatal": 95,
+      "ped_ksi": 946,
+      "fatal_pct": 3.57,
+      "ksi_pct": 35.54
+    },
+    {
+      "cls": "bicycle",
+      "ped_casualties": 2009,
+      "ped_fatal": 6,
+      "ped_ksi": 652,
+      "fatal_pct": 0.3,
+      "ksi_pct": 32.45
+    },
+    {
+      "cls": "hgv",
+      "ped_casualties": 964,
+      "ped_fatal": 163,
+      "ped_ksi": 497,
+      "fatal_pct": 16.91,
+      "ksi_pct": 51.56
+    }
+  ],
+  "vehicles": [
+    {
+      "id": "compact_sedan",
+      "name": "Compact Sedan (baseline)",
+      "short": "Compact Sedan",
+      "mass_kg": 1380,
+      "hood_cm": 72,
+      "cd_a_m2": 0.62,
+      "wh_km_ev": 148,
+      "axles": 2,
+      "hood_lethality_mult": 1.0,
+      "source_kind": "sourced",
+      "note": "Baseline reference passenger car (e.g. Civic/Corolla class; low blunt-profile hood ~72 cm)."
+    },
+    {
+      "id": "midsize_suv",
+      "name": "Midsize Crossover / SUV",
+      "short": "Midsize SUV",
+      "mass_kg": 1880,
+      "hood_cm": 96,
+      "cd_a_m2": 0.82,
+      "wh_km_ev": 195,
+      "axles": 2,
+      "hood_lethality_mult": 1.38,
+      "source_kind": "sourced",
+      "note": "Higher hood (~96 cm) shifts pedestrian primary impact from lower legs to pelvis/thorax (IIHS / Tefft)."
+    },
+    {
+      "id": "full_pickup",
+      "name": "Full-Size Pickup / Large SUV",
+      "short": "Full Pickup/SUV",
+      "mass_kg": 2550,
+      "hood_cm": 122,
+      "cd_a_m2": 1.08,
+      "wh_km_ev": 265,
+      "axles": 2,
+      "hood_lethality_mult": 1.72,
+      "source_kind": "sourced",
+      "note": "Blunt 120+ cm hood strikes adult chest/head directly and carries nearly 2\u00d7 sedan kinetic energy."
+    },
+    {
+      "id": "heavy_ev_suv",
+      "name": "Heavy Electric Flagship SUV",
+      "short": "Heavy EV SUV",
+      "mass_kg": 3100,
+      "hood_cm": 112,
+      "cd_a_m2": 0.96,
+      "wh_km_ev": 285,
+      "axles": 2,
+      "hood_lethality_mult": 1.62,
+      "source_kind": "sourced",
+      "note": "100+ kWh pack pushes curb mass over 3 tonnes: zero tailpipe CO2, high momentum & tyre/road wear."
+    },
+    {
+      "id": "two_wheeler",
+      "name": "Urban 2-Wheeler / Motorcycle",
+      "short": "2-Wheeler",
+      "mass_kg": 195,
+      "hood_cm": 65,
+      "cd_a_m2": 0.42,
+      "wh_km_ev": 32,
+      "axles": 2,
+      "hood_lethality_mult": 0.55,
+      "source_kind": "sourced",
+      "note": "Minimal energy imposed on others, but zero crash cell: highest rider lethality per VKT in FARS & STATS19."
+    },
+    {
+      "id": "city_bus",
+      "name": "12 m City Transit Bus (40 pax)",
+      "short": "City Bus (per pax)",
+      "mass_kg": 14500,
+      "hood_cm": 140,
+      "cd_a_m2": 5.8,
+      "wh_km_ev": 1150,
+      "axles": 2,
+      "hood_lethality_mult": 2.15,
+      "source_kind": "sourced",
+      "note": "Heavy per vehicle (high AASHO axle load), but carries 30\u201350 people per chassis (lowest mass/pax)."
+    }
+  ],
+  "sources": [
+    {
+      "id": "fars_crss",
+      "label": "US NHTSA FARS (2019\u20132024) & CRSS (2021\u20132024)",
+      "detail": "Aggregated locally from MargaGrid empirical reality parquets (fatal crash involvements vs. survey-weighted police-reported involvements)."
+    },
+    {
+      "id": "stats19",
+      "label": "UK DfT STATS19 (2021\u20132024)",
+      "detail": "Pedestrian casualties linked directly to striking vehicle type (cars/taxis vs. light vans vs. HGVs vs. buses)."
+    },
+    {
+      "id": "tefft_iihs",
+      "label": "Tefft (2013, AAA) & IIHS Hood-Height Studies (2023)",
+      "detail": "Speed-dependent pedestrian fatality logistic curve + elevated/blunt front-end severity multiplier."
+    },
+    {
+      "id": "aasho",
+      "label": "AASHO Road Test Fourth-Power Law",
+      "detail": "Pavement structural fatigue scales roughly as (axle load / reference load)^4."
+    }
+  ]
+}

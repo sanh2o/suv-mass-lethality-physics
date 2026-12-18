@@ -1,0 +1,7 @@
+id,name,mass_kg,hood_cm,ke_48kmh_kj,ped_fatal_48kmh_pct,ped_rel_to_sedan,partner_dv_share_pct,road_wear_w4_mult,ev_kwh_yr,tier
+compact_sedan,Compact Sedan,1380,72,122.7,19.5,1.00,50,1.00,1331,low-external-cost
+midsize_suv,Midsize SUV,1880,96,167.1,26.3,1.35,58,3.44,1702,moderate-footprint
+full_pickup,Full Pickup/SUV,2550,122,226.7,33.7,1.73,65,11.66,2195,high-external-cost
+heavy_ev_suv,Heavy EV SUV,3100,112,275.6,30.9,1.58,69,25.46,2422,high-external-cost
+two_wheeler,2-Wheeler,195,65,17.3,17.5,0.90,12,0.00,597,low-external-cost
+city_bus,City Bus (per pax),14500,140,1288.9,38.8,1.99,91,12188.65,11033,high-external-cost
